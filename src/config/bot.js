@@ -68,9 +68,9 @@ export const botConfig = {
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#FFA500",
-      approved: "#00FF00",
-      denied: "#FF0000",
+      pending: "#ffffff",
+      approved: "#ffffff",
+      denied: "#ffffff",
     },
 
     // How long users must wait before submitting another application (hours).
@@ -97,24 +97,24 @@ export const botConfig = {
       secondary: "#fa97bf",
 
       // Standard status colors for success/error/warning/info messages.
-      success: "#57F287",
-      error: "#ED4245",
-      warning: "#FEE75C",
-      info: "#3498DB",
+      success: "#ffc0da",
+      error: "#ffc0da",
+      warning: "ffc0da",
+      info: "#ffc0da",
 
       // Neutral utility colors.
       
       light: "#FFFFFF",
-      dark: "#202225",
-      gray: "#99AAB5",
+      dark: "#fa97bf",
+      gray: "#ffc0da",
 
       // Discord-style palette shortcuts.
-      blurple: "#5865F2",
-      green: "#57F287",
-      yellow: "#FEE75C",
-      fuchsia: "#EB459E",
-      red: "#ED4245",
-      black: "#000000",
+      blurple: "#fa97bf",
+      green: "#fa97bf",
+      yellow: "#fa97bf",
+      fuchsia: "#fa97bf",
+      red: "#fa97bf",
+      black: "#fa97bf",
 
       // Feature-specific colors.
       giveaway: {
@@ -122,22 +122,22 @@ export const botConfig = {
         ended: "#ED4245",
       },
       ticket: {
-        open: "#57F287",
-        claimed: "#FAA61A",
-        closed: "#ED4245",
-        pending: "#99AAB5",
+        open: "#ffffff",
+        claimed: "#ffffff",
+        closed: "#ffffff",
+        pending: "#fffffff",
       },
-      economy: "#F1C40F",
-      birthday: "#E91E63",
-      moderation: "#9B59B6",
+      economy: "#ffffff",
+      birthday: "#fffffff",
+      moderation: "#ffffff",
 
       // Ticket priority color mapping.
       priority: {
-        none: "#95A5A6",
-        low: "#3498db",
-        medium: "#2ecc71",
-        high: "#f1c40f",
-        urgent: "#e74c3c",
+        none: "#fffffff",
+        low: "#ffffff",
+        medium: "#ffffff",
+        high: "#fffffff",
+        urgent: "#ffffff",
       },
     },
     footer: {
