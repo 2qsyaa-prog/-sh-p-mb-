@@ -36,20 +36,7 @@ export default {
                             "The main message/description for the ticket panel.",
                         )
                         .setRequired(true),
-                )
-                .addStringOption((option) =>
-                    option
-                        .setName("button_label")
-                        .setDescription(
-                            "The label for the ticket creation button (default: Create Ticket)",
-                             )
-                    
-                .addStringOption((option) =>
-                    option
-                        .setName("button_label")
-                        .setDescription(
-                            "The label for the ticket creation button (default: Create Ticket)",
-                        )
+            
                                  
                                   )
                 .addStringOption((option) =>
@@ -59,13 +46,8 @@ export default {
                             "The label for the ticket creation button (default: Create Ticket)",
                         )
                                  
-                                  )
-                .addStringOption((option) =>
-                    option
-                        .setName("button_label")
-                        .setDescription(
-                            "The label for the ticket creation button (default: Create Ticket)",
-                    
+
+                                 
                 )
                 .addChannelOption((option) =>
                     option
