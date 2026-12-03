@@ -93,8 +93,8 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
-      secondary: "#2F3136",
+      primary: "#ffc0da",
+      secondary: "#fa97bf",
 
       // Standard status colors for success/error/warning/info messages.
       success: "#57F287",
@@ -103,6 +103,7 @@ export const botConfig = {
       info: "#3498DB",
 
       // Neutral utility colors.
+      
       light: "#FFFFFF",
       dark: "#202225",
       gray: "#99AAB5",
