@@ -118,8 +118,8 @@ export const botConfig = {
 
       // Feature-specific colors.
       giveaway: {
-        active: "#57F287",
-        ended: "#ED4245",
+        active: "#ffffff",
+        ended: "#fffffff",
       },
       ticket: {
         open: "#ffffff",
